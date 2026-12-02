@@ -1,12 +1,12 @@
-<a href="https://amphora.markets"><img src="assets/banner.png" alt="Amphora: credit that knows the market" width="100%"></a>
+<a href="https://amphora.markets"><img src="assets/banner.png" alt="Amphora: borrow anywhere, stay clear of liquidation" width="100%"></a>
 
-### Credit that knows the market.
+### Borrow anywhere. Stay clear of liquidation.
 
-Amphora is a non-custodial credit and yield hub for the Hyperliquid stack.
+Amphora is safer borrowing for the Hyperliquid stack, from your own wallet.
 
-- **Best borrow rate, every lender.** One quote across HyperLend, HypurrFi, Felix, Morpho and Euler, with borrow caps and real liquidity taken into account.
-- **Limits from real order-book depth.** Safe loan sizes come from how much the collateral can actually be sold for on Hyperliquid, not a fixed LTV.
-- **Loans that look after themselves.** Auto-protect, stop-loss, take-profit, auto-refinance and auto-yield, run by keepers on verified contracts.
+- **The cheapest loan that can actually fill.** One quote across HyperLend, HypurrFi, Felix, Morpho, Euler and Amphora's own market, sized to how much the collateral can really be sold for on Hyperliquid.
+- **A keeper that steps in before liquidation.** Auto-protect, stop-loss, take-profit and auto-refinance, enforced by verified contracts.
+- **A USDC vault that follows written rules.** Amphora's Morpho vault lends only to well-graded markets, capped by order-book depth, owned by a Safe.
 
 **Live on** HyperEVM · risk oracle on Elysium
 
